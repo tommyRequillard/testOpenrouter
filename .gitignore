@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log
+pnpm-lock.yaml
+yarn.lock
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# Coverage
+coverage/
+
+# Generated files
+dist/
+build/
+
+# Sensible files
+info.txt
+
+# Optional: npm global files
+npm-debug.log
+
+# Optional: local app data
+/.idea/

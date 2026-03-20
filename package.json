@@ -1,0 +1,12 @@
+{
+  "name": "test-openrouter",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node example.js"
+  },
+  "dependencies": {
+    "@openrouter/sdk": "^0.9.11",
+    "dotenv": "^17.3.1"
+  }
+}
